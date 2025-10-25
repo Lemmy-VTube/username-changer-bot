@@ -52,7 +52,7 @@ The project uses the following main tools and libraries:
 2.  **Clone the repository and navigate to the folder:**
 
     ```bash
-    git clone https://github.com/Kitty-Ilnazik/telegram-bot-template.git
+    git clone https://github.com/Lemmy-VTube/username-changer-bot.git
     cd telegram-bot-template
     ```
 
@@ -76,7 +76,7 @@ The project uses the following main tools and libraries:
 1.  **Clone the repository and navigate to the folder:**
 
     ```bash
-    git clone https://github.com/Kitty-Ilnazik/telegram-bot-template.git
+    git clone https://github.com/Lemmy-VTube/username-changer-bot.git
     cd telegram-bot-template
     ```
 
