@@ -53,7 +53,7 @@ The project uses the following main tools and libraries:
 
     ```bash
     git clone https://github.com/Lemmy-VTube/username-changer-bot.git
-    cd telegram-bot-template
+    cd username-changer-bot
     ```
 
 3.  **Configure environment variables:**
@@ -67,7 +67,6 @@ The project uses the following main tools and libraries:
 
 4.  **Install dependencies and run:**
     ```bash
-    uv sync
     uv run start
     ```
 
@@ -77,7 +76,7 @@ The project uses the following main tools and libraries:
 
     ```bash
     git clone https://github.com/Lemmy-VTube/username-changer-bot.git
-    cd telegram-bot-template
+    cd username-changer-bot
     ```
 
 2.  **Configure environment variables:**
@@ -99,7 +98,7 @@ The project uses the following main tools and libraries:
     - **macOS/Linux:**
       ```bash
       python3 -m venv .venv
-      source .venv/bin/activate
+      . .venv/bin/activate
       ```
 
 4.  **Install dependencies:**
@@ -147,19 +146,19 @@ The project uses the following main tools and libraries:
 2.  **Build and run the Docker image:**
 
     ```bash
-    docker build -t telegram-bot-template .
+    docker build -t username-changer-bot .
     ```
 
     - `docker build`: Command to build a Docker image.
-    - `-t telegram-bot-template`: Assigns the tag (name) `telegram-bot-template` to the created image.
+    - `-t username-changer-bot`: Assigns the tag (name) `username-changer-bot` to the created image.
     - `.`: Indicates that the Dockerfile is in the current directory.
 
     ```bash
-    docker run -d --name my-telegram-bot --env-file src/.env telegram-bot-template
+    docker run -d --name username-changer-bot --env-file src/.env username-changer-bot-image
     ```
 
     - `docker run`: Command to run a Docker container.
     - `-d`: Runs the container in detached mode.
-    - `--name my-telegram-bot`: Assigns the name `my-telegram-bot` to the running container.
+    - `--name username-changer-bot`: Assigns the name `username-changer-bot` to the running container.
     - `--env-file src/.env`: Instructs Docker to use environment variables from `src/.env` inside the container.
-    - `telegram-bot-template`: The name of the Docker image to run.
+    - `username-changer-bot-image`: The name of the Docker image to run.
